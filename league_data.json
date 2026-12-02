@@ -1,6 +1,6 @@
 {
   "current_week": 14,
-  "last_updated": "2026-12-01 19:52:08 UTC",
+  "last_updated": "2026-12-02 07:24:37 UTC",
   "members": {
     "Jared": {
       "teams": [
@@ -396,7 +396,7 @@
     },
     {
       "team": "Indiana",
-      "opponent": "@UCLA",
+      "opponent": "UCLA",
       "spread": "IU -14",
       "over_under": "O/U 38.5",
       "game_time": "Sat 12/05 • 07:00 PM CT",
@@ -498,7 +498,7 @@
       "team": "Miami",
       "opponent": "Wake Forest",
       "spread": "MIA -3.5",
-      "over_under": "O/U 57.5",
+      "over_under": "O/U 56.5",
       "game_time": "Sat 12/05 • 11:00 AM CT",
       "status": "STATUS_SCHEDULED",
       "result": "PENDING",
@@ -587,7 +587,7 @@
     {
       "team": "North Texas",
       "opponent": "@UTSA",
-      "spread": "UTSA -7.5",
+      "spread": "UTSA -7",
       "over_under": "O/U 54.5",
       "game_time": "Sat 12/05 • 07:00 PM CT",
       "status": "STATUS_SCHEDULED",
@@ -846,7 +846,7 @@
     },
     {
       "team": "UCLA",
-      "opponent": "Indiana",
+      "opponent": "@Indiana",
       "spread": "IU -14",
       "over_under": "O/U 38.5",
       "game_time": "Sat 12/05 • 07:00 PM CT",
@@ -867,7 +867,7 @@
     {
       "team": "UTSA",
       "opponent": "North Texas",
-      "spread": "UTSA -7.5",
+      "spread": "UTSA -7",
       "over_under": "O/U 54.5",
       "game_time": "Sat 12/05 • 07:00 PM CT",
       "status": "STATUS_SCHEDULED",
@@ -918,7 +918,7 @@
       "team": "Wake Forest",
       "opponent": "@Miami",
       "spread": "MIA -3.5",
-      "over_under": "O/U 57.5",
+      "over_under": "O/U 56.5",
       "game_time": "Sat 12/05 • 11:00 AM CT",
       "status": "STATUS_SCHEDULED",
       "result": "PENDING",
@@ -11626,7 +11626,7 @@
       },
       {
         "team": "Indiana",
-        "opponent": "@UCLA",
+        "opponent": "UCLA",
         "spread": "IU -14",
         "over_under": "O/U 38.5",
         "game_time": "Sat 12/05 • 07:00 PM CT",
@@ -11728,7 +11728,7 @@
         "team": "Miami",
         "opponent": "Wake Forest",
         "spread": "MIA -3.5",
-        "over_under": "O/U 57.5",
+        "over_under": "O/U 56.5",
         "game_time": "Sat 12/05 • 11:00 AM CT",
         "status": "STATUS_SCHEDULED",
         "result": "PENDING",
@@ -11817,7 +11817,7 @@
       {
         "team": "North Texas",
         "opponent": "@UTSA",
-        "spread": "UTSA -7.5",
+        "spread": "UTSA -7",
         "over_under": "O/U 54.5",
         "game_time": "Sat 12/05 • 07:00 PM CT",
         "status": "STATUS_SCHEDULED",
@@ -12076,7 +12076,7 @@
       },
       {
         "team": "UCLA",
-        "opponent": "Indiana",
+        "opponent": "@Indiana",
         "spread": "IU -14",
         "over_under": "O/U 38.5",
         "game_time": "Sat 12/05 • 07:00 PM CT",
@@ -12097,7 +12097,7 @@
       {
         "team": "UTSA",
         "opponent": "North Texas",
-        "spread": "UTSA -7.5",
+        "spread": "UTSA -7",
         "over_under": "O/U 54.5",
         "game_time": "Sat 12/05 • 07:00 PM CT",
         "status": "STATUS_SCHEDULED",
@@ -12148,7 +12148,7 @@
         "team": "Wake Forest",
         "opponent": "@Miami",
         "spread": "MIA -3.5",
-        "over_under": "O/U 57.5",
+        "over_under": "O/U 56.5",
         "game_time": "Sat 12/05 • 11:00 AM CT",
         "status": "STATUS_SCHEDULED",
         "result": "PENDING",
