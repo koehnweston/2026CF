@@ -1,6 +1,6 @@
 {
   "current_week": 14,
-  "last_updated": "2026-12-02 07:24:37 UTC",
+  "last_updated": "2026-12-04 18:33:29 UTC",
   "members": {
     "Jared": {
       "teams": [
@@ -247,7 +247,7 @@
     {
       "team": "Boise State",
       "opponent": "San Diego State",
-      "spread": "BOIS -16.5",
+      "spread": "BOIS -17.5",
       "over_under": "O/U 57.5",
       "game_time": "Fri 12/04 • 07:00 PM CT",
       "status": "STATUS_SCHEDULED",
@@ -357,8 +357,8 @@
     {
       "team": "Georgia",
       "opponent": "Texas",
-      "spread": "UGA -9.5",
-      "over_under": "O/U 44.5",
+      "spread": "UGA -7.5",
+      "over_under": "O/U 43.5",
       "game_time": "Sat 12/05 • 03:00 PM CT",
       "status": "STATUS_SCHEDULED",
       "result": "PENDING",
@@ -497,8 +497,8 @@
     {
       "team": "Miami",
       "opponent": "Wake Forest",
-      "spread": "MIA -3.5",
-      "over_under": "O/U 56.5",
+      "spread": "MIA -3",
+      "over_under": "O/U 57.5",
       "game_time": "Sat 12/05 • 11:00 AM CT",
       "status": "STATUS_SCHEDULED",
       "result": "PENDING",
@@ -587,8 +587,8 @@
     {
       "team": "North Texas",
       "opponent": "@UTSA",
-      "spread": "UTSA -7",
-      "over_under": "O/U 54.5",
+      "spread": "UTSA -4.5",
+      "over_under": "O/U 57.5",
       "game_time": "Sat 12/05 • 07:00 PM CT",
       "status": "STATUS_SCHEDULED",
       "result": "PENDING",
@@ -717,7 +717,7 @@
     {
       "team": "San Diego State",
       "opponent": "@Boise State",
-      "spread": "BOIS -16.5",
+      "spread": "BOIS -17.5",
       "over_under": "O/U 57.5",
       "game_time": "Fri 12/04 • 07:00 PM CT",
       "status": "STATUS_SCHEDULED",
@@ -787,8 +787,8 @@
     {
       "team": "Texas",
       "opponent": "@Georgia",
-      "spread": "UGA -9.5",
-      "over_under": "O/U 44.5",
+      "spread": "UGA -7.5",
+      "over_under": "O/U 43.5",
       "game_time": "Sat 12/05 • 03:00 PM CT",
       "status": "STATUS_SCHEDULED",
       "result": "PENDING",
@@ -807,7 +807,7 @@
     {
       "team": "Texas Tech",
       "opponent": "@Utah",
-      "spread": "UTAH -2.5",
+      "spread": "UTAH -1.5",
       "over_under": "O/U 61.5",
       "game_time": "Fri 12/04 • 07:00 PM CT",
       "status": "STATUS_SCHEDULED",
@@ -867,8 +867,8 @@
     {
       "team": "UTSA",
       "opponent": "North Texas",
-      "spread": "UTSA -7",
-      "over_under": "O/U 54.5",
+      "spread": "UTSA -4.5",
+      "over_under": "O/U 57.5",
       "game_time": "Sat 12/05 • 07:00 PM CT",
       "status": "STATUS_SCHEDULED",
       "result": "PENDING",
@@ -877,7 +877,7 @@
     {
       "team": "Utah",
       "opponent": "Texas Tech",
-      "spread": "UTAH -2.5",
+      "spread": "UTAH -1.5",
       "over_under": "O/U 61.5",
       "game_time": "Fri 12/04 • 07:00 PM CT",
       "status": "STATUS_SCHEDULED",
@@ -917,8 +917,8 @@
     {
       "team": "Wake Forest",
       "opponent": "@Miami",
-      "spread": "MIA -3.5",
-      "over_under": "O/U 56.5",
+      "spread": "MIA -3",
+      "over_under": "O/U 57.5",
       "game_time": "Sat 12/05 • 11:00 AM CT",
       "status": "STATUS_SCHEDULED",
       "result": "PENDING",
@@ -11477,7 +11477,7 @@
       {
         "team": "Boise State",
         "opponent": "San Diego State",
-        "spread": "BOIS -16.5",
+        "spread": "BOIS -17.5",
         "over_under": "O/U 57.5",
         "game_time": "Fri 12/04 • 07:00 PM CT",
         "status": "STATUS_SCHEDULED",
@@ -11587,8 +11587,8 @@
       {
         "team": "Georgia",
         "opponent": "Texas",
-        "spread": "UGA -9.5",
-        "over_under": "O/U 44.5",
+        "spread": "UGA -7.5",
+        "over_under": "O/U 43.5",
         "game_time": "Sat 12/05 • 03:00 PM CT",
         "status": "STATUS_SCHEDULED",
         "result": "PENDING",
@@ -11727,8 +11727,8 @@
       {
         "team": "Miami",
         "opponent": "Wake Forest",
-        "spread": "MIA -3.5",
-        "over_under": "O/U 56.5",
+        "spread": "MIA -3",
+        "over_under": "O/U 57.5",
         "game_time": "Sat 12/05 • 11:00 AM CT",
         "status": "STATUS_SCHEDULED",
         "result": "PENDING",
@@ -11817,8 +11817,8 @@
       {
         "team": "North Texas",
         "opponent": "@UTSA",
-        "spread": "UTSA -7",
-        "over_under": "O/U 54.5",
+        "spread": "UTSA -4.5",
+        "over_under": "O/U 57.5",
         "game_time": "Sat 12/05 • 07:00 PM CT",
         "status": "STATUS_SCHEDULED",
         "result": "PENDING",
@@ -11947,7 +11947,7 @@
       {
         "team": "San Diego State",
         "opponent": "@Boise State",
-        "spread": "BOIS -16.5",
+        "spread": "BOIS -17.5",
         "over_under": "O/U 57.5",
         "game_time": "Fri 12/04 • 07:00 PM CT",
         "status": "STATUS_SCHEDULED",
@@ -12017,8 +12017,8 @@
       {
         "team": "Texas",
         "opponent": "@Georgia",
-        "spread": "UGA -9.5",
-        "over_under": "O/U 44.5",
+        "spread": "UGA -7.5",
+        "over_under": "O/U 43.5",
         "game_time": "Sat 12/05 • 03:00 PM CT",
         "status": "STATUS_SCHEDULED",
         "result": "PENDING",
@@ -12037,7 +12037,7 @@
       {
         "team": "Texas Tech",
         "opponent": "@Utah",
-        "spread": "UTAH -2.5",
+        "spread": "UTAH -1.5",
         "over_under": "O/U 61.5",
         "game_time": "Fri 12/04 • 07:00 PM CT",
         "status": "STATUS_SCHEDULED",
@@ -12097,8 +12097,8 @@
       {
         "team": "UTSA",
         "opponent": "North Texas",
-        "spread": "UTSA -7",
-        "over_under": "O/U 54.5",
+        "spread": "UTSA -4.5",
+        "over_under": "O/U 57.5",
         "game_time": "Sat 12/05 • 07:00 PM CT",
         "status": "STATUS_SCHEDULED",
         "result": "PENDING",
@@ -12107,7 +12107,7 @@
       {
         "team": "Utah",
         "opponent": "Texas Tech",
-        "spread": "UTAH -2.5",
+        "spread": "UTAH -1.5",
         "over_under": "O/U 61.5",
         "game_time": "Fri 12/04 • 07:00 PM CT",
         "status": "STATUS_SCHEDULED",
@@ -12147,8 +12147,8 @@
       {
         "team": "Wake Forest",
         "opponent": "@Miami",
-        "spread": "MIA -3.5",
-        "over_under": "O/U 56.5",
+        "spread": "MIA -3",
+        "over_under": "O/U 57.5",
         "game_time": "Sat 12/05 • 11:00 AM CT",
         "status": "STATUS_SCHEDULED",
         "result": "PENDING",
