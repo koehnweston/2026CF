@@ -1,6 +1,6 @@
 {
-  "current_week": 14,
-  "last_updated": "2026-12-04 18:33:29 UTC",
+  "current_week": 15,
+  "last_updated": "2026-12-08 21:38:51 UTC",
   "members": {
     "Jared": {
       "teams": [
@@ -206,13 +206,13 @@
     },
     {
       "team": "Army",
-      "opponent": "BYE",
-      "spread": "N/A",
-      "over_under": "",
-      "game_time": "BYE WEEK",
+      "opponent": "Navy",
+      "spread": "NAVY -2.5",
+      "over_under": "O/U 37.5",
+      "game_time": "Sat 12/12 • 02:00 PM CT",
       "status": "STATUS_SCHEDULED",
-      "result": "BYE",
-      "is_bye": true
+      "result": "PENDING",
+      "is_bye": false
     },
     {
       "team": "Auburn",
@@ -246,13 +246,13 @@
     },
     {
       "team": "Boise State",
-      "opponent": "San Diego State",
-      "spread": "BOIS -17.5",
-      "over_under": "O/U 57.5",
-      "game_time": "Fri 12/04 • 07:00 PM CT",
+      "opponent": "BYE",
+      "spread": "N/A",
+      "over_under": "",
+      "game_time": "BYE WEEK",
       "status": "STATUS_SCHEDULED",
-      "result": "PENDING",
-      "is_bye": false
+      "result": "BYE",
+      "is_bye": true
     },
     {
       "team": "California",
@@ -356,13 +356,13 @@
     },
     {
       "team": "Georgia",
-      "opponent": "Texas",
-      "spread": "UGA -7.5",
-      "over_under": "O/U 43.5",
-      "game_time": "Sat 12/05 • 03:00 PM CT",
+      "opponent": "BYE",
+      "spread": "N/A",
+      "over_under": "",
+      "game_time": "BYE WEEK",
       "status": "STATUS_SCHEDULED",
-      "result": "PENDING",
-      "is_bye": false
+      "result": "BYE",
+      "is_bye": true
     },
     {
       "team": "Georgia Tech",
@@ -396,13 +396,13 @@
     },
     {
       "team": "Indiana",
-      "opponent": "UCLA",
-      "spread": "IU -14",
-      "over_under": "O/U 38.5",
-      "game_time": "Sat 12/05 • 07:00 PM CT",
+      "opponent": "BYE",
+      "spread": "N/A",
+      "over_under": "",
+      "game_time": "BYE WEEK",
       "status": "STATUS_SCHEDULED",
-      "result": "PENDING",
-      "is_bye": false
+      "result": "BYE",
+      "is_bye": true
     },
     {
       "team": "Iowa",
@@ -496,13 +496,13 @@
     },
     {
       "team": "Miami",
-      "opponent": "Wake Forest",
-      "spread": "MIA -3",
-      "over_under": "O/U 57.5",
-      "game_time": "Sat 12/05 • 11:00 AM CT",
+      "opponent": "BYE",
+      "spread": "N/A",
+      "over_under": "",
+      "game_time": "BYE WEEK",
       "status": "STATUS_SCHEDULED",
-      "result": "PENDING",
-      "is_bye": false
+      "result": "BYE",
+      "is_bye": true
     },
     {
       "team": "Michigan",
@@ -556,13 +556,13 @@
     },
     {
       "team": "Navy",
-      "opponent": "BYE",
-      "spread": "N/A",
-      "over_under": "",
-      "game_time": "BYE WEEK",
+      "opponent": "@Army",
+      "spread": "NAVY -2.5",
+      "over_under": "O/U 37.5",
+      "game_time": "Sat 12/12 • 02:00 PM CT",
       "status": "STATUS_SCHEDULED",
-      "result": "BYE",
-      "is_bye": true
+      "result": "PENDING",
+      "is_bye": false
     },
     {
       "team": "Nebraska",
@@ -586,13 +586,13 @@
     },
     {
       "team": "North Texas",
-      "opponent": "@UTSA",
-      "spread": "UTSA -4.5",
-      "over_under": "O/U 57.5",
-      "game_time": "Sat 12/05 • 07:00 PM CT",
+      "opponent": "BYE",
+      "spread": "N/A",
+      "over_under": "",
+      "game_time": "BYE WEEK",
       "status": "STATUS_SCHEDULED",
-      "result": "PENDING",
-      "is_bye": false
+      "result": "BYE",
+      "is_bye": true
     },
     {
       "team": "Northwestern",
@@ -716,13 +716,13 @@
     },
     {
       "team": "San Diego State",
-      "opponent": "@Boise State",
-      "spread": "BOIS -17.5",
-      "over_under": "O/U 57.5",
-      "game_time": "Fri 12/04 • 07:00 PM CT",
+      "opponent": "BYE",
+      "spread": "N/A",
+      "over_under": "",
+      "game_time": "BYE WEEK",
       "status": "STATUS_SCHEDULED",
-      "result": "PENDING",
-      "is_bye": false
+      "result": "BYE",
+      "is_bye": true
     },
     {
       "team": "South Carolina",
@@ -786,13 +786,13 @@
     },
     {
       "team": "Texas",
-      "opponent": "@Georgia",
-      "spread": "UGA -7.5",
-      "over_under": "O/U 43.5",
-      "game_time": "Sat 12/05 • 03:00 PM CT",
+      "opponent": "BYE",
+      "spread": "N/A",
+      "over_under": "",
+      "game_time": "BYE WEEK",
       "status": "STATUS_SCHEDULED",
-      "result": "PENDING",
-      "is_bye": false
+      "result": "BYE",
+      "is_bye": true
     },
     {
       "team": "Texas A&M",
@@ -806,13 +806,13 @@
     },
     {
       "team": "Texas Tech",
-      "opponent": "@Utah",
-      "spread": "UTAH -1.5",
-      "over_under": "O/U 61.5",
-      "game_time": "Fri 12/04 • 07:00 PM CT",
+      "opponent": "BYE",
+      "spread": "N/A",
+      "over_under": "",
+      "game_time": "BYE WEEK",
       "status": "STATUS_SCHEDULED",
-      "result": "PENDING",
-      "is_bye": false
+      "result": "BYE",
+      "is_bye": true
     },
     {
       "team": "Tulane",
@@ -846,13 +846,13 @@
     },
     {
       "team": "UCLA",
-      "opponent": "@Indiana",
-      "spread": "IU -14",
-      "over_under": "O/U 38.5",
-      "game_time": "Sat 12/05 • 07:00 PM CT",
+      "opponent": "BYE",
+      "spread": "N/A",
+      "over_under": "",
+      "game_time": "BYE WEEK",
       "status": "STATUS_SCHEDULED",
-      "result": "PENDING",
-      "is_bye": false
+      "result": "BYE",
+      "is_bye": true
     },
     {
       "team": "USC",
@@ -866,23 +866,23 @@
     },
     {
       "team": "UTSA",
-      "opponent": "North Texas",
-      "spread": "UTSA -4.5",
-      "over_under": "O/U 57.5",
-      "game_time": "Sat 12/05 • 07:00 PM CT",
+      "opponent": "BYE",
+      "spread": "N/A",
+      "over_under": "",
+      "game_time": "BYE WEEK",
       "status": "STATUS_SCHEDULED",
-      "result": "PENDING",
-      "is_bye": false
+      "result": "BYE",
+      "is_bye": true
     },
     {
       "team": "Utah",
-      "opponent": "Texas Tech",
-      "spread": "UTAH -1.5",
-      "over_under": "O/U 61.5",
-      "game_time": "Fri 12/04 • 07:00 PM CT",
+      "opponent": "BYE",
+      "spread": "N/A",
+      "over_under": "",
+      "game_time": "BYE WEEK",
       "status": "STATUS_SCHEDULED",
-      "result": "PENDING",
-      "is_bye": false
+      "result": "BYE",
+      "is_bye": true
     },
     {
       "team": "Vanderbilt",
@@ -916,13 +916,13 @@
     },
     {
       "team": "Wake Forest",
-      "opponent": "@Miami",
-      "spread": "MIA -3",
-      "over_under": "O/U 57.5",
-      "game_time": "Sat 12/05 • 11:00 AM CT",
+      "opponent": "BYE",
+      "spread": "N/A",
+      "over_under": "",
+      "game_time": "BYE WEEK",
       "status": "STATUS_SCHEDULED",
-      "result": "PENDING",
-      "is_bye": false
+      "result": "BYE",
+      "is_bye": true
     },
     {
       "team": "Washington",
@@ -11477,11 +11477,11 @@
       {
         "team": "Boise State",
         "opponent": "San Diego State",
-        "spread": "BOIS -17.5",
-        "over_under": "O/U 57.5",
+        "spread": "Line TBD",
+        "over_under": "",
         "game_time": "Fri 12/04 • 07:00 PM CT",
-        "status": "STATUS_SCHEDULED",
-        "result": "PENDING",
+        "status": "STATUS_FINAL",
+        "result": "WIN",
         "is_bye": false
       },
       {
@@ -11587,11 +11587,11 @@
       {
         "team": "Georgia",
         "opponent": "Texas",
-        "spread": "UGA -7.5",
-        "over_under": "O/U 43.5",
+        "spread": "Line TBD",
+        "over_under": "",
         "game_time": "Sat 12/05 • 03:00 PM CT",
-        "status": "STATUS_SCHEDULED",
-        "result": "PENDING",
+        "status": "STATUS_FINAL",
+        "result": "WIN",
         "is_bye": false
       },
       {
@@ -11627,11 +11627,11 @@
       {
         "team": "Indiana",
         "opponent": "UCLA",
-        "spread": "IU -14",
-        "over_under": "O/U 38.5",
+        "spread": "Line TBD",
+        "over_under": "",
         "game_time": "Sat 12/05 • 07:00 PM CT",
-        "status": "STATUS_SCHEDULED",
-        "result": "PENDING",
+        "status": "STATUS_FINAL",
+        "result": "WIN",
         "is_bye": false
       },
       {
@@ -11727,11 +11727,11 @@
       {
         "team": "Miami",
         "opponent": "Wake Forest",
-        "spread": "MIA -3",
-        "over_under": "O/U 57.5",
+        "spread": "Line TBD",
+        "over_under": "",
         "game_time": "Sat 12/05 • 11:00 AM CT",
-        "status": "STATUS_SCHEDULED",
-        "result": "PENDING",
+        "status": "STATUS_FINAL",
+        "result": "LOSS",
         "is_bye": false
       },
       {
@@ -11817,11 +11817,11 @@
       {
         "team": "North Texas",
         "opponent": "@UTSA",
-        "spread": "UTSA -4.5",
-        "over_under": "O/U 57.5",
+        "spread": "Line TBD",
+        "over_under": "",
         "game_time": "Sat 12/05 • 07:00 PM CT",
-        "status": "STATUS_SCHEDULED",
-        "result": "PENDING",
+        "status": "STATUS_FINAL",
+        "result": "LOSS",
         "is_bye": false
       },
       {
@@ -11947,11 +11947,11 @@
       {
         "team": "San Diego State",
         "opponent": "@Boise State",
-        "spread": "BOIS -17.5",
-        "over_under": "O/U 57.5",
+        "spread": "Line TBD",
+        "over_under": "",
         "game_time": "Fri 12/04 • 07:00 PM CT",
-        "status": "STATUS_SCHEDULED",
-        "result": "PENDING",
+        "status": "STATUS_FINAL",
+        "result": "LOSS",
         "is_bye": false
       },
       {
@@ -12017,11 +12017,11 @@
       {
         "team": "Texas",
         "opponent": "@Georgia",
-        "spread": "UGA -7.5",
-        "over_under": "O/U 43.5",
+        "spread": "Line TBD",
+        "over_under": "",
         "game_time": "Sat 12/05 • 03:00 PM CT",
-        "status": "STATUS_SCHEDULED",
-        "result": "PENDING",
+        "status": "STATUS_FINAL",
+        "result": "LOSS",
         "is_bye": false
       },
       {
@@ -12037,11 +12037,11 @@
       {
         "team": "Texas Tech",
         "opponent": "@Utah",
-        "spread": "UTAH -1.5",
-        "over_under": "O/U 61.5",
+        "spread": "Line TBD",
+        "over_under": "",
         "game_time": "Fri 12/04 • 07:00 PM CT",
-        "status": "STATUS_SCHEDULED",
-        "result": "PENDING",
+        "status": "STATUS_FINAL",
+        "result": "LOSS",
         "is_bye": false
       },
       {
@@ -12077,11 +12077,11 @@
       {
         "team": "UCLA",
         "opponent": "@Indiana",
-        "spread": "IU -14",
-        "over_under": "O/U 38.5",
+        "spread": "Line TBD",
+        "over_under": "",
         "game_time": "Sat 12/05 • 07:00 PM CT",
-        "status": "STATUS_SCHEDULED",
-        "result": "PENDING",
+        "status": "STATUS_FINAL",
+        "result": "LOSS",
         "is_bye": false
       },
       {
@@ -12097,21 +12097,21 @@
       {
         "team": "UTSA",
         "opponent": "North Texas",
-        "spread": "UTSA -4.5",
-        "over_under": "O/U 57.5",
+        "spread": "Line TBD",
+        "over_under": "",
         "game_time": "Sat 12/05 • 07:00 PM CT",
-        "status": "STATUS_SCHEDULED",
-        "result": "PENDING",
+        "status": "STATUS_FINAL",
+        "result": "WIN",
         "is_bye": false
       },
       {
         "team": "Utah",
         "opponent": "Texas Tech",
-        "spread": "UTAH -1.5",
-        "over_under": "O/U 61.5",
+        "spread": "Line TBD",
+        "over_under": "",
         "game_time": "Fri 12/04 • 07:00 PM CT",
-        "status": "STATUS_SCHEDULED",
-        "result": "PENDING",
+        "status": "STATUS_FINAL",
+        "result": "WIN",
         "is_bye": false
       },
       {
@@ -12147,12 +12147,814 @@
       {
         "team": "Wake Forest",
         "opponent": "@Miami",
-        "spread": "MIA -3",
-        "over_under": "O/U 57.5",
+        "spread": "Line TBD",
+        "over_under": "",
         "game_time": "Sat 12/05 • 11:00 AM CT",
+        "status": "STATUS_FINAL",
+        "result": "WIN",
+        "is_bye": false
+      },
+      {
+        "team": "Washington",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Washington State",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "West Virginia",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Wisconsin",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      }
+    ],
+    "15": [
+      {
+        "team": "Alabama",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Arizona",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Arizona State",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Arkansas",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Army",
+        "opponent": "Navy",
+        "spread": "NAVY -2.5",
+        "over_under": "O/U 37.5",
+        "game_time": "Sat 12/12 • 02:00 PM CT",
         "status": "STATUS_SCHEDULED",
         "result": "PENDING",
         "is_bye": false
+      },
+      {
+        "team": "Auburn",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "BYU",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Baylor",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Boise State",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "California",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Cincinnati",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Clemson",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Colorado",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Duke",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "East Carolina",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Florida",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Florida Atlantic",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Florida State",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Fresno State",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Georgia",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Georgia Tech",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Houston",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Illinois",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Indiana",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Iowa",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Iowa State",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Kansas",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Kansas State",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Kentucky",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "LSU",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Louisville",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Maryland",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Memphis",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Miami",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Michigan",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Minnesota",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Mississippi State",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Missouri",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "NC State",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Navy",
+        "opponent": "@Army",
+        "spread": "NAVY -2.5",
+        "over_under": "O/U 37.5",
+        "game_time": "Sat 12/12 • 02:00 PM CT",
+        "status": "STATUS_SCHEDULED",
+        "result": "PENDING",
+        "is_bye": false
+      },
+      {
+        "team": "Nebraska",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "North Carolina",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "North Texas",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Northwestern",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Notre Dame",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Ohio State",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Oklahoma",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Oklahoma State",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Ole Miss",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Oregon",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Oregon State",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Penn State",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Pittsburgh",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Rutgers",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "SMU",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "San Diego State",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "South Carolina",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "South Florida",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Syracuse",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "TCU",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Temple",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Tennessee",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Texas",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Texas A&M",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Texas Tech",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Tulane",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Tulsa",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "UCF",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "UCLA",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "USC",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "UTSA",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Utah",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Vanderbilt",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Virginia",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Virginia Tech",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
+      },
+      {
+        "team": "Wake Forest",
+        "opponent": "BYE",
+        "spread": "N/A",
+        "over_under": "",
+        "game_time": "BYE WEEK",
+        "status": "STATUS_SCHEDULED",
+        "result": "BYE",
+        "is_bye": true
       },
       {
         "team": "Washington",
