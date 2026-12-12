@@ -1,6 +1,6 @@
 {
   "current_week": 15,
-  "last_updated": "2026-12-08 21:38:51 UTC",
+  "last_updated": "2026-12-12 02:58:16 UTC",
   "members": {
     "Jared": {
       "teams": [
@@ -207,7 +207,7 @@
     {
       "team": "Army",
       "opponent": "Navy",
-      "spread": "NAVY -2.5",
+      "spread": "NAVY -3",
       "over_under": "O/U 37.5",
       "game_time": "Sat 12/12 • 02:00 PM CT",
       "status": "STATUS_SCHEDULED",
@@ -557,7 +557,7 @@
     {
       "team": "Navy",
       "opponent": "@Army",
-      "spread": "NAVY -2.5",
+      "spread": "NAVY -3",
       "over_under": "O/U 37.5",
       "game_time": "Sat 12/12 • 02:00 PM CT",
       "status": "STATUS_SCHEDULED",
@@ -12239,7 +12239,7 @@
       {
         "team": "Army",
         "opponent": "Navy",
-        "spread": "NAVY -2.5",
+        "spread": "NAVY -3",
         "over_under": "O/U 37.5",
         "game_time": "Sat 12/12 • 02:00 PM CT",
         "status": "STATUS_SCHEDULED",
@@ -12589,7 +12589,7 @@
       {
         "team": "Navy",
         "opponent": "@Army",
-        "spread": "NAVY -2.5",
+        "spread": "NAVY -3",
         "over_under": "O/U 37.5",
         "game_time": "Sat 12/12 • 02:00 PM CT",
         "status": "STATUS_SCHEDULED",
